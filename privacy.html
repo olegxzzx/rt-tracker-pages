@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — rt_tracker</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --card: #121826;
+      --border: #1f293d;
+      --text: #e6edf3;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 32px 16px;
+    }
+    main {
+      width: 100%;
+      max-width: 720px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 36px 32px;
+      height: fit-content;
+    }
+    h1 { font-size: 26px; margin-bottom: 6px; }
+    .updated { font-size: 13px; color: var(--muted); margin-bottom: 24px; }
+    h2 { font-size: 16px; margin: 22px 0 8px; color: var(--text); }
+    p, li { color: var(--muted); font-size: 14.5px; margin-bottom: 10px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .back {
+      display: inline-block;
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      width: 100%;
+      font-size: 14px;
+    }
+    @media (max-width: 480px) {
+      main { padding: 26px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <div class="updated">Last updated: January 1, 2027 · Application: rt_tracker</div>
+
+    <p>
+      <strong>rt_tracker</strong> is a private application used exclusively by its owner for personal
+      read-only access to the Google Ads API. It is not offered as a public service or SaaS product.
+    </p>
+
+    <h2>1. Data Accessed</h2>
+    <p>
+      With explicit OAuth 2.0 authorization from the account owner, the application retrieves read-only
+      advertising reporting data (such as campaign names, impressions, clicks, spend, and conversion metrics)
+      from the Google Ads API. No campaign settings, budgets, or ads are modified.
+    </p>
+
+    <h2>2. Data Storage &amp; Security</h2>
+    <ul>
+      <li>All retrieved data and OAuth credentials are stored strictly locally on the owner's private machine.</li>
+      <li>Data is never sold, rented, or shared with any third parties or external services.</li>
+      <li>No third-party analytics, tracking pixels, or cookies are used on this site.</li>
+    </ul>
+
+    <h2>3. Data Retention &amp; Revocation</h2>
+    <p>
+      Access can be revoked at any time via the owner's Google Account permissions page, and local
+      data can be deleted directly from the local environment.
+    </p>
+
+    <h2>4. Contact</h2>
+    <p>
+      For any questions regarding this privacy policy, contact:
+      <a href="mailto:your-email@example.com">your-email@example.com</a>
+    </p>
+
+    <div class="back">
+      <a href="index.html">← Back to rt_tracker</a> · <a href="terms.html">Terms of Service</a>
+    </div>
+  </main>
+</body>
+</html>
